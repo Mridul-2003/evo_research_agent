@@ -1,0 +1,13 @@
+beautifulsoup4
+fastapi
+langchain
+langchain-openai
+langchain-google-genai
+langchain-ollama
+python-dotenv
+python-multipart
+requests
+selenium
+setuptools
+undetected-chromedriver
+uvicorn[standard]

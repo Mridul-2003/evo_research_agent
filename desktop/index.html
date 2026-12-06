@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d19">
+  <title>J.A.R.V.I.S. Research</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✳</div><div><strong>EVO</strong><small>RESEARCH INTELLIGENCE</small></div></div>
+      <div class="section-label">WORKSPACE</div>
+      <div class="nav-item active"><span>⌕</span> Research console</div>
+      <button class="nav-item" id="newChat"><span>↻</span> New conversation</button>
+      <div class="section-label">MODEL</div>
+      <label class="setting-label" for="provider">Provider</label>
+      <select class="setting-control" id="provider"><option value="openai">OpenAI</option><option value="gemini">Gemini</option></select>
+      <label class="setting-label" for="model">Model</label>
+      <select class="setting-control" id="model"></select>
+      <label class="setting-label" for="apiKey">API key</label>
+      <input class="setting-control" id="apiKey" type="password" placeholder="Paste your API key" autocomplete="off">
+      <small class="key-note">Key stays in this window and is sent with your requests.</small>
+      <div class="section-label">SESSION MEMORY</div>
+      <div class="memory-card"><div class="memory-title">SHORT TERM CONTEXT</div><div class="memory-row"><span>Recent exchanges</span><span id="memoryCount">0 / 10</span></div><div class="memory-track"><div id="memoryFill"></div></div><p>Only the latest 10 exchanges are remembered.</p></div>
+      <div class="side-footer">ArXiv <i></i> SearXNG <i></i> Web extraction</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="top-title">EVO <span>/</span> RESEARCH CONSOLE</div><div class="status"><i class="status-dot"></i><span id="statusText">Connecting</span></div></header>
+      <section class="workspace">
+        <div class="hero"><div class="orb-area"><div class="orb" id="orb"><div class="orb-core"></div></div></div><h1 id="headline">Hello, I’m EVO.</h1><p id="subheadline">Ask a question to begin your research.</p><div class="wave" id="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="conversation" id="conversation" aria-live="polite"><div class="welcome" id="welcome"><strong>Research, with a little more intelligence.</strong><br>I'll search papers and the web, inspect useful sources, and remember our last 10 exchanges.</div></div>
+        <div class="suggestions" id="suggestions"><button>What are the latest advances in fusion energy?</button><button>Find papers on interpretability in language models</button><button>Summarize evidence on urban heat islands</button></div>
+        <form class="composer" id="chatForm"><div class="input-row"><textarea id="query" rows="1" placeholder="Ask EVO anything…" aria-label="Message"></textarea><button class="send-button" id="send" type="submit" aria-label="Send">↑</button></div><div class="composer-meta"><span>Research powered by your selected model</span><span>ENTER TO SEND</span></div></form>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
