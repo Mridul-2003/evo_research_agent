@@ -1,0 +1,1 @@
+[![Architecture diagram of mridul-2003/evo_research_agent](https://gitdiagram.com/mridul-2003/evo_research_agent/diagram.png)](https://gitdiagram.com/mridul-2003/evo_research_agent?utm_source=readme&utm_medium=picture)
